@@ -1,0 +1,62 @@
+/* Toàn bộ layout */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;          /* cao đúng 1 khung nhìn */
+    display: flex;
+    overflow: hidden;       /* không cuộn trang */
+    background-color: #fafafa;
+}
+
+/* Thanh bên trái */
+nav {
+    width: 230px;
+    background-color: #f7efe7;
+    padding: 15px 20px;      /* giảm padding trên dưới */
+    box-shadow: 2px 0 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 100vh;           /* cao đúng bằng màn hình */
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+/* Tiêu đề */
+nav h2 {
+    text-align: center;
+    color: #663300;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* Liên kết trong menu */
+nav a {
+    text-decoration: none;
+    color: #333;
+    padding: 8px 10px;
+    margin-bottom: 4px;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background-color: #e6d8c3;
+}
+
+nav a.active {
+    background-color: #d4b890;
+    color: white;
+}
+
+/* Nội dung bên phải */
+iframe {
+    border: none;
+    width: calc(100% - 260px); /* chừa khoảng cách với menu */
+    height: 100vh;             /* chiếm toàn bộ chiều cao */
+    margin-left: 272px;        /* đẩy qua phải */
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,150 @@
+/* CSS cho file style.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#back {
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 8px 10px;
+    margin-left: 50px;
+    margin-top: 50px;
+    font-size: 12px;
+    /* Màu sắc - Nền trong suốt, chữ và viền có màu */
+    background-color: transparent;
+    color: #007bff;
+    /* Màu chữ (giống màu viền) */
+    border: 2px solid #007bff;
+    /* Viền màu xanh */
+    /* Hình dáng */
+    border-radius: 8px;
+    /* Hiệu ứng */
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    /* Hiệu ứng mượt cho tất cả thuộc tính */
+}
+
+
+/* Khi di chuột vào */
+
+#back:hover {
+    background-color: #007bff;
+    /* Nền đổi thành màu xanh */
+    color: white;
+    /* Chữ đổi thành màu trắng */
+}
+
+
+/* Khi nhấn */
+
+#back:active {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.form-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 600px;
+    /* Tăng độ rộng để chứa 2 mục */
+    overflow: hidden;
+}
+
+.form-header {
+    background-color: #e8c9a2;
+    padding: 20px 25px;
+}
+
+.form-header h2 {
+    margin: 0;
+    color: #4f3d2e;
+    font-size: 20px;
+}
+
+.form-body {
+    padding: 25px;
+}
+
+
+/* PHẦN THAY ĐỔI CHÍNH ĐỂ ĐẶT NÚT KẾ BÊN
+   Chúng ta sẽ dùng display: flex cho form-group 
+*/
+
+.form-group {
+    display: flex;
+    /* Cho các mục bên trong nằm ngang */
+    align-items: flex-end;
+    /* Căn chỉnh theo đáy (label, input, button) */
+    gap: 10px;
+    /* Khoảng cách giữa các mục */
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+
+/* Tạo 2 phần tử con cho label và input */
+
+.input-wrapper {
+    flex-grow: 1;
+    /* Cho phép ô input chiếm hết phần thừa */
+}
+
+.form-group input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.btn-submit {
+    /* Nút không còn 100% chiều rộng nữa */
+    background-color: #e0ac71;
+    color: #4f3d2e;
+    border: none;
+    padding: 12px 20px;
+    /* Điều chỉnh padding cho nút */
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    white-space: nowrap;
+    /* Ngăn nút bị xuống dòng */
+}
+
+.btn-submit:hover {
+    background-color: #d69f61;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+/* Nếu muốn khung cao vừa phải để không dính sát mép */
+
+.page-wrapper {
+    margin: 0;
+}

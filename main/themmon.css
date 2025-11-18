@@ -1,0 +1,200 @@
+/* =======================
+   Giao diện tổng thể
+======================= */
+
+body {
+    background: #fbf8f6;
+    font-family: "Inter", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#back {
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 8px 10px;
+    margin-left: 50px;
+    margin-top: 50px;
+    font-size: 12px;
+    /* Màu sắc - Nền trong suốt, chữ và viền có màu */
+    background-color: transparent;
+    color: #007bff;
+    /* Màu chữ (giống màu viền) */
+    border: 2px solid #007bff;
+    /* Viền màu xanh */
+    /* Hình dáng */
+    border-radius: 8px;
+    /* Hiệu ứng */
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    /* Hiệu ứng mượt cho tất cả thuộc tính */
+}
+
+
+/* Khi di chuột vào */
+
+#back:hover {
+    background-color: #007bff;
+    /* Nền đổi thành màu xanh */
+    color: white;
+    /* Chữ đổi thành màu trắng */
+}
+
+
+/* Khi nhấn */
+
+#back:active {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+
+/* Khung bao toàn trang */
+
+.page-wrapper {
+    width: 90%;
+    max-width: 960px;
+    background: #fffaf6;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+    margin: 30px auto;
+    overflow: hidden;
+}
+
+
+/* Thanh tiêu đề */
+
+.page-header {
+    background: linear-gradient(90deg, #e6a96b 0%, #f8e1c3 100%);
+    padding: 16px 22px;
+}
+
+.page-header h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #3b2f26;
+    white-space: nowrap;
+}
+
+
+/* Nội dung form chính */
+
+.card {
+    padding: 28px 36px;
+}
+
+
+/* Lưới form */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px 28px;
+}
+
+
+/* Hàng form */
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    color: #4a3a2a;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea,
+input[type="file"] {
+    border: 1px solid #d7bfa4;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #fffdfb;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #e6a96b;
+    box-shadow: 0 0 0 3px rgba(230, 169, 107, 0.25);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+
+/* Nút chính */
+
+.btn-primary {
+    background: #e6a96b;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 30px;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: background 0.25s, transform 0.1s;
+}
+
+.btn-primary:hover {
+    background: #d48c4f;
+    transform: translateY(-1px);
+}
+
+
+/* Hàng chứa nút */
+
+.action-row {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+
+/* Responsive nhẹ */
+
+@media (max-width: 600px) {
+    .card {
+        padding: 20px;
+    }
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+/* Nếu muốn khung cao vừa phải để không dính sát mép */
+
+.page-wrapper {
+    margin: 0;
+}
